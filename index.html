@@ -39,6 +39,36 @@ footer{text-align:center;color:var(--muted);font:italic 14px Georgia,serif;margi
  <div class="date"><span class="eyebrow">today</span><strong id="today"></strong><span class="muted" id="todayFull"></span></div>
 </header>
 <div class="callout">A reminder: you do not need to change your whole life in one day. Keep the small promises you make to yourself, then begin again tomorrow.</div>
+
+<section class="auth-card" aria-label="Cloud sync and account">
+  <div class="cardhead">
+    <div>
+      <h2>Save across devices</h2>
+      <p class="sub">Sign in to sync your planner between your Mac and Android.</p>
+    </div>
+    <span class="pill" id="syncBadge">not connected</span>
+  </div>
+  <div id="authForm">
+    <div class="auth-grid">
+      <label class="muted">Email address
+        <input id="authEmail" type="email" autocomplete="email" placeholder="you@example.com">
+      </label>
+      <label class="muted">Password
+        <input id="authPassword" type="password" autocomplete="current-password" placeholder="At least 6 characters">
+      </label>
+    </div>
+    <div class="auth-actions">
+      <button class="btn" id="signUpBtn" type="button">Create account</button>
+      <button class="btn soft" id="signInBtn" type="button">Log in</button>
+    </div>
+  </div>
+  <div id="signedInPanel" hidden>
+    <p class="sub" id="signedInEmail"></p>
+    <div class="auth-actions"><button class="btn soft" id="signOutBtn" type="button">Log out</button></div>
+  </div>
+  <p class="auth-status" id="syncStatus" role="status">Enter your email and password to connect cloud sync.</p>
+</section>
+
 <nav class="nav">
  <button class="tab active" data-tab="week">weekly rhythm</button><button class="tab" data-tab="habits">habit garden</button><button class="tab" data-tab="school">school & SNBT</button><button class="tab" data-tab="tasks">homework desk</button><button class="tab" data-tab="reset">weekly reset</button>
 </nav>
